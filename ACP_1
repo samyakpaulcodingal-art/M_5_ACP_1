@@ -1,0 +1,9 @@
+// Print 10 random numbers between 1 and 100
+
+let count = 1;
+
+while (count <= 10) {
+    let randomNumber = Math.floor(Math.random() * 100) + 1;
+    console.log("Random Number " + count + ": " + randomNumber);
+    count++;
+}
